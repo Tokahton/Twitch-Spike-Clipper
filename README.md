@@ -10,7 +10,9 @@ ones are worth posting.
 
 Everything runs on your own PC, in a local web dashboard. No Twitch login, no paid AI service.
 
-![The dashboard watching a channel: the chat chart with four spikes, and the four clips they made](docs/screenshots/dashboard.png)
+<img width="1400" height="1000" alt="image" src="https://github.com/user-attachments/assets/a9b6cac6-35e1-475b-a87e-553c2e785e6c" /><img width="1400" height="1000" alt="image" src="https://github.com/user-attachments/assets/efaf5197-ca9c-4308-8644-b5985868950c" /><img width="1400" height="1000" alt="image" src="https://github.com/user-attachments/assets/2f148302-c546-4a44-b666-ee4c0a38d6e3" />
+
+
 
 *Screenshots use made-up demo data and test-pattern video.*
 
