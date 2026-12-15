@@ -1,0 +1,7 @@
+.venv/
+clips/
+__pycache__/
+*.pyc
+.speech-venv/
+spike_clipper/models/whisper-small/
+tiktok-profile/

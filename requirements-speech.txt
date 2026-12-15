@@ -1,0 +1,2 @@
+# For subtitles only, installed into .speech-venv (see the README). Brings numpy and huggingface_hub with it.
+faster-whisper>=1.0
