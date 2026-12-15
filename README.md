@@ -1,6 +1,7 @@
 # Spike Clipper
 
 **Clips the moment Twitch chat goes off.**
+Donations btc wallet: bc1qdm2ey7q8l3t0207p9gq5m4vlk7f8rnmfg0thkm
 
 Spike Clipper counts Twitch chat every 10 seconds. When chat suddenly jumps well above its
 normal level, something just happened on stream, so it saves the 20 seconds before the spike
